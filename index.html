@@ -21,20 +21,46 @@
         <div class="creatmodal">
             <div class="creatmodaltop"><h1>Новый материал</h1></div>
             <div class="inp1">
+                <form class="creatForm">
                 <p>Название *</p>
-                <input type="text" placeholder="Напр: Muhammad" style="color: white;" class="nameinp"  >
-            </div>
-
-            <div class="inp1">
+                <input name="name" type="text" placeholder="Напр: Muhammad" style="color: black;"  >
                 <p>Статус</p>
-                <input type="text" placeholder="Todo,Complete,in progress" style="color: white;" class="imginp">
+                <select name="status" id="">
+                    <option value="Todo">Todo</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Complete">Complete</option>
+                </select>
             </div>
             <div class="CreatCancel">
-                <button class="Cancel">Отмена</button>
-                <button class="Creat">Создать</button>
+                <button type="button" class="Cancel">Отмена</button>
+                <button type="submit" class="Creat">Создать</button>
             </div>
+            </form>
         </div>
     </div>
+
+<div class="backeditmodal">
+        <div class="editmodal">
+            <div class="editmodaltop"><h1>Новый материал</h1></div>
+            <div class="inpedit1">
+                <form class="editForm">
+                <p>Название *</p>
+                <input name="name" type="text" placeholder="Напр: Muhammad" style="color: black;"  >
+                <p>Статус</p>
+                <select name="status" id="">
+                    <option value="Todo">Todo</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Complete">Complete</option>
+                </select>
+            </div>
+            <div class="CreateditCancel">
+                <button type="button" class="Canceledit">Отмена</button>
+                <button type="submit" class="Editedit">Изменить</button>
+            </div>
+            </form>
+        </div>
+    </div>
+
 
 
       <table border="1">
@@ -47,7 +73,6 @@
     </tr>
   </thead>
   <tbody class="tbody">
-   
   </tbody>
 </table>
     </div>
