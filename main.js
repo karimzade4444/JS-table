@@ -7,6 +7,7 @@ let createForm = document.querySelector(".creatForm");
 let backeditmodal = document.querySelector(".backeditmodal");
 let Canceledit = document.querySelector(".Canceledit");
 let editForm = document.querySelector(".editForm");
+let search = document.querySelector(".search")
 
 let data = [
   {
@@ -36,6 +37,7 @@ function render(p) {
     name.textContent = element.name;
     let status = document.createElement("td");
     status.textContent = element.status;
+    status.style.color = element.status == "Todo"?"gray":element.status =="In Progress"?"yellow":"green"
     let action = document.createElement("td");
     let div = document.createElement("div");
     let editbtn = document.createElement("button");
@@ -93,7 +95,7 @@ editForm.onsubmit = ()=>{
     handleEdit();
 };
 
-Search.oninput = () => {
-  let searchBlock = blocks.filter((el) => el.par.includes(Search.value));
-  return searchBlock ? render(searchBlock) : render(blocks);
+search.oninput = () => {
+  let searchdata = data.filter((el) => el.name.includes(search.value));
+  return searchdata ? render(searchdata) : render(data);
 };
