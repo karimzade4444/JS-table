@@ -4,6 +4,8 @@ let newTask = document.querySelector(".newTask");
 let backcreatmodal = document.querySelector(".backcreatmodal");
 let Cancel = document.querySelector(".Cancel");
 let createForm = document.querySelector(".creatForm");
+let backeditmodal = document.querySelector(".backeditmodal");
+let Canceledit = document.querySelector(".Canceledit");
 
 let data = [
   {
@@ -28,7 +30,7 @@ function render(p) {
   p.forEach((element, ind) => {
     let tr = document.createElement("tr");
     let id = document.createElement("td");
-    id.textContent = ind+1;
+    id.textContent = ind + 1;
     let name = document.createElement("td");
     name.textContent = element.name;
     let status = document.createElement("td");
@@ -46,6 +48,18 @@ function render(p) {
     deletebtn.onclick = () => {
       data = data.filter((item) => item.id !== element.id);
       render(data);
+    };
+    editbtn.onclick = () => {
+      backeditmodal.style.display = "block";
+      blocks.forEach((elem) => {
+        editmodalid.value = elem.id;
+        nameinpedit.value = elem.par;
+        imginpedit.value = elem.img;
+        tareaedit.value = elem.txt;
+      });
+    };
+    Canceledit.onclick = () => {
+      backeditmodal.style.display = "none";
     };
   });
 }
