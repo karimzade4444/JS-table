@@ -9,22 +9,32 @@
   <body>
     <div class="container">
       <div class="top">
-        <h1>TODO  list  Demo  App</h1>
+        <h1>TODO list Demo App</h1>
         <p>Do it now.</p>
       </div>
       <div class="middle">
-        <input type="search" /> <button class="newTask">Add Task</button>
+        <input type="search" class="search" />
+        <button class="newTask">Add Task</button>
       </div>
-      <table>
-        <tr>
-          <th>#</th>
-          <th>Task name</th>
-          <th>Status</th>
-          <th>Edit</th>
-          <th>Remove</th>
-        </tr>
-        
-      </table>
+
+      <table border="1">
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Task name</th>
+      <th>Status</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody >
+    <tr>
+       <td>1</td>
+       <td>npm</td>
+       <td>ac</td>
+       <td ><div><button>✍️</button><button>🗑️</button></div></td>
+    </tr>
+  </tbody>
+</table>
     </div>
     <script src="main.js"></script>
   </body>

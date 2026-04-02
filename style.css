@@ -17,3 +17,40 @@
     text-align: center;
     background-color: rgba(155, 123, 41, 0.586);
 }
+
+.middle{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.search{
+    width: 350px;
+    height: 30px;
+    background-color: rgba(127, 255, 212, 0.626);
+}
+
+.newTask{
+    width: 100px;
+    height: 40px;
+    background-color: rgba(0, 255, 255, 0);
+    border-radius: 10px;
+    color: aqua;
+    border: 1px solid aqua;
+    font-size: 20px;
+}
+
+
+table{
+    margin-top: 100px;
+    width: 100%;
+}
+td{
+    text-align: center;
+}
+
+.edit{
+    width: 40px;
+    height: 30px;
+    border: 2px solid aqua;
+}
