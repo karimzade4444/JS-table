@@ -41,6 +41,14 @@ function render(p){
      action.append(div)
      tr.append(id,name,status,action)
      tbody.append(tr)
+     deletebtn.onclick = () => {
+      data = data.filter((item) => item.id !== element.id);
+      render(data);
+    };
     });
 }
 render(data)
+
+
+
+
