@@ -6,6 +6,7 @@ let Cancel = document.querySelector(".Cancel");
 let createForm = document.querySelector(".creatForm");
 let backeditmodal = document.querySelector(".backeditmodal");
 let Canceledit = document.querySelector(".Canceledit");
+let editForm = document.querySelector(".editForm");
 
 let data = [
   {
@@ -51,12 +52,9 @@ function render(p) {
     };
     editbtn.onclick = () => {
       backeditmodal.style.display = "block";
-      blocks.forEach((elem) => {
-        editmodalid.value = elem.id;
-        nameinpedit.value = elem.par;
-        imginpedit.value = elem.img;
-        tareaedit.value = elem.txt;
-      });
+      editForm.id.value = element.id;
+      editForm.name.value = element.name;
+      editForm.status.value = element.status;
     };
     Canceledit.onclick = () => {
       backeditmodal.style.display = "none";
@@ -81,4 +79,21 @@ createForm.onsubmit = () => {
   backcreatmodal.style.display = "none";
   createForm.reset();
   render(data);
+};
+
+const handleEdit = () => {
+  event.preventDefault();
+  const updatedData = Object.fromEntries(new FormData(editForm));
+  const newData = data.map((el) => (el.id == editForm.id.value ? { ...el, ...updatedData } : el));
+  render(newData);
+  backeditmodal.style.display="none"
+};
+
+editForm.onsubmit = ()=>{
+    handleEdit();
+};
+
+Search.oninput = () => {
+  let searchBlock = blocks.filter((el) => el.par.includes(Search.value));
+  return searchBlock ? render(searchBlock) : render(blocks);
 };
