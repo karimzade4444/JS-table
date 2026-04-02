@@ -1,7 +1,7 @@
 let container = document.querySelector(".container")
 let tbody = document.querySelector(".tbody")
-
-
+let newTask = document.querySelector(".newTask")
+let backcreatmodal = document.querySelector(".backcreatmodal")
 
 let data = [{
     id:1,
@@ -48,6 +48,11 @@ function render(p){
     });
 }
 render(data)
+
+
+newTask.onclick = () =>{
+backcreatmodal.style.display = "block"
+}
 
 
 
