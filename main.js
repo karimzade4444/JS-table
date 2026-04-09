@@ -48,7 +48,7 @@ function render(p) {
     action.append(div);
     tr.append(id, name, status, action);
     tbody.append(tr);
-    deletebtn.onclick = () => {
+    deletebtn.onclick = () => {z
       data = data.filter((item) => item.id !== element.id);
       render(data);
     };
